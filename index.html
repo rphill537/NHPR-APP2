@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tech Handbook</title>
+  <meta name="description" content="Documentation & important info for the tech team">
+  <!-- iOS PWA tweaks -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Tech Handbook">
+  <link rel="apple-touch-icon" href="assets/app-icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/app-icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Tech Handbook</h1>
+    <button id="editToggle" class="tab-button" aria-pressed="false" title="Toggle edit mode">Edit</button>
+    <nav class="tabs" role="tablist" aria-label="Primary">
+      <button class="tab-button" data-view="home" aria-selected="true">Home</button>
+      <button class="tab-button" data-view="sites">Transmitter Sites</button>
+      <button class="tab-button" data-view="projects">Projects</button>
+      <button class="tab-button" data-view="docs">Docs</button>
+    </nav>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <footer class="app-footer">
+    <small>
+      v1.0 • Works offline • Add to Home Screen for an app-like experience
+    </small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
